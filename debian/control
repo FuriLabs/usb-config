@@ -1,0 +1,20 @@
+Source: usb-config
+Section: utils
+Priority: optional
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
+Build-Depends: debhelper-compat (= 13),
+               gcc,
+               make,
+               pkg-config,
+               libandroid-properties-dev,
+               libglib2.0-dev,
+               libnm-dev,
+Standards-Version: 4.7.0
+
+Package: usb-config
+Architecture: any
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+Description: USB configuration daemon
+ Daemon for managing USB gadget configurations and exposing
+ USB configuration controls through D-Bus.
