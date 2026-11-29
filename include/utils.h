@@ -61,4 +61,4 @@ read_from_file(const char *path);
 gboolean
 is_usb_tethering_active(void);
 
-#endif // UTILS_H
+#endif /* UTILS_H */

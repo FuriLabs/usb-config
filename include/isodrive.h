@@ -78,4 +78,4 @@ unmount_iso_file(void);
 gchar *
 read_mounted_file(void);
 
-#endif // ISODRIVE_H
+#endif /* ISODRIVE_H */
