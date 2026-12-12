@@ -1,0 +1,1 @@
+SUBSYSTEM=="misc", KERNEL=="usb_accessory", GROUP="plugdev", MODE="0660"

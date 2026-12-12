@@ -450,11 +450,14 @@ configure_accessory(void)
 {
     g_debug("Configuring for mode Accessory");
 
+    mkdir(GADGETDIR "/functions/" ACCESSORYCONFIG, 0755);
+
     cleanup_configfs();
 
-    write_to_file(GADGETDIR "/configs/" CONFIGNAME "/strings/0x409/configuration", "accessory");
+    write_to_file(GADGETDIR "/idVendor", "0x18d1");
+    write_to_file(GADGETDIR "/idProduct", "0x2d00");
 
-    mkdir(GADGETDIR "/functions/" ACCESSORYCONFIG, 0755);
+    write_to_file(GADGETDIR "/configs/" CONFIGNAME "/strings/0x409/configuration", "accessory");
 
     symlink(GADGETDIR "/functions/" ACCESSORYCONFIG, GADGETDIR "/configs/" CONFIGNAME "/" ACCESSORYCONFIG);
 

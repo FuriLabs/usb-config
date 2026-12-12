@@ -32,9 +32,11 @@ install: all
 	install -Dm644 data/usb-config.service $(DESTDIR)$(SYSTEMDDIR)/usb-config.service
 	install -Dm644 data/io.FuriOS.USBConfig.conf $(DESTDIR)$(PREFIX)/share/dbus-1/system.d/io.FuriOS.USBConfig.conf
 	install -Dm644 data/io.FuriOS.USBConfig.xml $(DESTDIR)$(PREFIX)/share/dbus-1/interfaces/io.FuriOS.USBConfig.xml
+	install -Dm644 data/70-usb-config.rules $(DESTDIR)$(PREFIX)/lib/udev/rules.d/70-usb-config-accessory.rules
 
 uninstall:
 	rm -f $(DESTDIR)$(SBINDIR)/$(TARGET)
 	rm -f $(DESTDIR)$(SYSTEMDDIR)/usb-config.service
 	rm -f $(DESTDIR)$(PREFIX)/share/dbus-1/system.d/io.FuriOS.USBConfig.conf
 	rm -f $(DESTDIR)$(PREFIX)/share/dbus-1/interfaces/io.FuriOS.USBConfig.xml
+	rm -f $(DESTDIR)$(PREFIX)/lib/udev/rules.d/70-usb-config.rules
